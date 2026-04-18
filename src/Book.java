@@ -1,0 +1,45 @@
+public class Book{
+
+    String title;
+    String author;
+
+    boolean isAvailable;
+
+    Book(String title, String author){
+
+        this.title = title;
+        this.author = author;
+        this.isAvailable = true;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
